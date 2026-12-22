@@ -1,0 +1,18 @@
+{
+ "itemGroup.climbinggloves": "Перчатки скалолаза",
+ "item.climbinggloves.wool_gloves": "Шерстяные перчатки",
+ "item.climbinggloves.leather_gloves": "Кожаные перчатки",
+ "item.climbinggloves.rubber_gloves": "Резиновые перчатки",
+ "item.climbinggloves.fur_gloves": "Меховые перчатки",
+ "item.climbinggloves.spiked_gloves": "Шипованные перчатки",
+ "climbinggloves.condition.ice": "Лёд",
+ "climbinggloves.condition.snow": "Снег",
+ "climbinggloves.condition.slippery": "Скользко",
+ "climbinggloves.condition.loose": "Осыпается",
+ "climbinggloves.condition.leaves": "Листва",
+ "climbinggloves.condition.wood": "Дерево: хороший хват",
+ "climbinggloves.condition.rain": "Дождь",
+ "climbinggloves.condition.blizzard": "Метель",
+ "climbinggloves.condition.cold": "Холод",
+ "climbinggloves.condition.heat": "Жара"
+}

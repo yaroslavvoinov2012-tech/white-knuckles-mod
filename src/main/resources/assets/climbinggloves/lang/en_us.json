@@ -1,0 +1,18 @@
+{
+ "itemGroup.climbinggloves": "Climbing Gloves",
+ "item.climbinggloves.wool_gloves": "Wool Gloves",
+ "item.climbinggloves.leather_gloves": "Leather Gloves",
+ "item.climbinggloves.rubber_gloves": "Rubber Gloves",
+ "item.climbinggloves.fur_gloves": "Fur Gloves",
+ "item.climbinggloves.spiked_gloves": "Spiked Gloves",
+ "climbinggloves.condition.ice": "Ice",
+ "climbinggloves.condition.snow": "Snow",
+ "climbinggloves.condition.slippery": "Slippery",
+ "climbinggloves.condition.loose": "Loose",
+ "climbinggloves.condition.leaves": "Leaves",
+ "climbinggloves.condition.wood": "Wood: good grip",
+ "climbinggloves.condition.rain": "Rain",
+ "climbinggloves.condition.blizzard": "Blizzard",
+ "climbinggloves.condition.cold": "Cold",
+ "climbinggloves.condition.heat": "Heat"
+}
